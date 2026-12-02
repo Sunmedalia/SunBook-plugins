@@ -8,7 +8,7 @@ In SunBook, open **Plugins → Store…**, or **F1 → Plugins: Browse Store…*
 | --- | --- | --- |
 | AI Explain | 1.3.2 | Python 3.9+ |
 | Markdown Tools | 1.2.4 | Python 3.9+ |
-| Send to Terminal | 1.0.0 | Python 3.9+ |
+| Send to Terminal | 1.1.0 | Python 3.9+ |
 | Text Tools | 1.0.4 | Python 3.9+ |
 
 Catalog: [index.json](index.json). Every ZIP in [packages/](packages/) contains complete source, plugin.json, README and Python SDK. The catalog is the trust source; checksums are not publisher signatures.
