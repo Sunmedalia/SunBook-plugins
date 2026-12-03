@@ -35,6 +35,17 @@
       "sha256": "a32c5fd724a4c0c54cce1209c6b89a99137a3019547b42d4a608380444aa8f66"
     },
     {
+      "id": "system-monitor",
+      "name": "System Monitor",
+      "version": "1.0.0",
+      "description": "Live CPU, memory, and disk usage in the SunBook status bar with an interactive read-only Markdown monitor dashboard.",
+      "author": "Sunmedalia",
+      "repository": "https://github.com/Sunmedalia/SunBook-plugins",
+      "runtime": "Python 3.9+ (python3)",
+      "url": "https://raw.githubusercontent.com/Sunmedalia/SunBook-plugins/main/packages/system-monitor-1.0.0.zip",
+      "sha256": "a8c387cf4e36b569e0ac9f3c47740a92b1fed39d856d0fd2051027fdc9876c8e"
+    },
+    {
       "id": "text-tools",
       "name": "Text Tools",
       "version": "1.0.4",
