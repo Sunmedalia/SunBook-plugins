@@ -4,30 +4,30 @@
     {
       "id": "ai-complete",
       "name": "AI Complete",
-      "version": "2.0.0",
-      "description": "AI inline ghost-text code completion (FIM & Chat modes). Sends only bounded code windows around the cursor after typing pauses.",
+      "version": "2.1.0",
+      "description": "AI inline ghost-text code completion (auto-detected FIM & Chat modes). Sends only bounded code windows around the cursor after typing pauses.",
       "author": "Sunmedalia",
       "repository": "https://github.com/Sunmedalia/SunBook-plugins",
       "runtime": "Native Go binary (zero external runtime)",
       "platforms": {
         "darwin/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/ai-complete-2.0.0-darwin-amd64.zip",
-          "sha256": "972ac0fada4a7846c80b33cee0c80223cb1b8bdea03a0381ae5699d5630f3f0a",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/ai-complete-2.1.0-darwin-amd64.zip",
+          "sha256": "0b5ad3ebb0d2f3ccf534c6a50b745f07018122bba2e15c581aa796cc7278ba2a",
           "runtime": "Native Go (darwin/amd64)"
         },
         "darwin/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/ai-complete-2.0.0-darwin-arm64.zip",
-          "sha256": "9a204edf40eaad6cc0971fb40d6befb0e05f1b59c5eed1b27504dcae1b3f4e7e",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/ai-complete-2.1.0-darwin-arm64.zip",
+          "sha256": "0426c4e52108616319f85c7e29d6860910a709dbf073c847c5430f25b2fa7697",
           "runtime": "Native Go (darwin/arm64)"
         },
         "linux/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/ai-complete-2.0.0-linux-amd64.zip",
-          "sha256": "679c5a506886056b15b16a5362fa23f98000a268f7242085a4353f540ae1bc65",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/ai-complete-2.1.0-linux-amd64.zip",
+          "sha256": "d3bfd8dd056865fd7a561bfd1a7f81b9046ab3ba2c4ddcd9502fe20fa5e504b0",
           "runtime": "Native Go (linux/amd64)"
         },
         "linux/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/ai-complete-2.0.0-linux-arm64.zip",
-          "sha256": "b22078cc3c83677234c779b3d92b4ef05b51b35c9d42b2964f7f58a849ce2c97",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/ai-complete-2.1.0-linux-arm64.zip",
+          "sha256": "35e159928c7afa9098af54e0f02d2da66af991e983ae564958a231d85be8dd23",
           "runtime": "Native Go (linux/arm64)"
         }
       }
@@ -42,23 +42,23 @@
       "runtime": "Native Go binary (zero external runtime)",
       "platforms": {
         "darwin/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/ai-explain-2.0.0-darwin-amd64.zip",
-          "sha256": "bc424d68b9ade3339ce018a87bdc6fa20eaf1f2ad04467d58e8fd9ddb89ec7ae",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/ai-explain-2.0.0-darwin-amd64.zip",
+          "sha256": "40dc94eeec544857185320d9fd127fb20f7d89fc3495ffe3c11a9731ef345b6f",
           "runtime": "Native Go (darwin/amd64)"
         },
         "darwin/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/ai-explain-2.0.0-darwin-arm64.zip",
-          "sha256": "4341cfbf9092405763ebe76e005ccfa0ead8835ff78ea0bfcef37f89196a69f9",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/ai-explain-2.0.0-darwin-arm64.zip",
+          "sha256": "3789d474feac966023dce4d2bb0f8fae9e14d273d83f49c60e7f110d1a134448",
           "runtime": "Native Go (darwin/arm64)"
         },
         "linux/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/ai-explain-2.0.0-linux-amd64.zip",
-          "sha256": "6f0493f96422f7987f72a7b8355e74356aef9a8a2da94aa6c563db609f95ec6d",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/ai-explain-2.0.0-linux-amd64.zip",
+          "sha256": "a3ef367de2425b9484f3f3fa49446276ef97c07d62650b4e26f1a80c9aa8fdb6",
           "runtime": "Native Go (linux/amd64)"
         },
         "linux/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/ai-explain-2.0.0-linux-arm64.zip",
-          "sha256": "3525324466dd1a243147d382584e2e1869aa72a1b515a50e6dd45db2922e5d0c",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/ai-explain-2.0.0-linux-arm64.zip",
+          "sha256": "7a15afbe1dacda5b87593596bf00cb59f35a3d3174c13b3f1d13760eb04f6745",
           "runtime": "Native Go (linux/arm64)"
         }
       }
@@ -73,23 +73,23 @@
       "runtime": "Native Go binary (zero external runtime)",
       "platforms": {
         "darwin/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/markdown-tools-2.0.0-darwin-amd64.zip",
-          "sha256": "8517a13a7d14969058d8c208d6a0d7281ffb09ed2ae0767b091e864f7fbfe694",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/markdown-tools-2.0.0-darwin-amd64.zip",
+          "sha256": "8edfd4fab2f2bba71977a0e4a381756121f2e00066a6de5f7268ceaff0c7a783",
           "runtime": "Native Go (darwin/amd64)"
         },
         "darwin/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/markdown-tools-2.0.0-darwin-arm64.zip",
-          "sha256": "d1f480bba807d71133f31dbe7a726a593023b00be4bd3e06ace7e41676d6d4d2",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/markdown-tools-2.0.0-darwin-arm64.zip",
+          "sha256": "f68ac89c54f5272f230d836c2e7108b41b4dcfab4833e3c4e230ccf606a3df3c",
           "runtime": "Native Go (darwin/arm64)"
         },
         "linux/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/markdown-tools-2.0.0-linux-amd64.zip",
-          "sha256": "a194ab92555baa816ff03b59139b3e220730e2c4ee7560ddd527138c15ac0512",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/markdown-tools-2.0.0-linux-amd64.zip",
+          "sha256": "0067b1b5aa9c2fcb462728b0d7cbfd17c6f5fa304e43b46cc843384adb956756",
           "runtime": "Native Go (linux/amd64)"
         },
         "linux/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/markdown-tools-2.0.0-linux-arm64.zip",
-          "sha256": "57225ce0facdbb4d2338f38236a3f0014ddeb8ef8ba19f67981b5ee92673490a",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/markdown-tools-2.0.0-linux-arm64.zip",
+          "sha256": "e2da97cd5c74e77f4dd89dbbaa27322f3c6b7f68f750ff945faf2e99889a1323",
           "runtime": "Native Go (linux/arm64)"
         }
       }
@@ -104,23 +104,23 @@
       "runtime": "Native Go binary (zero external runtime)",
       "platforms": {
         "darwin/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/send-to-terminal-2.0.0-darwin-amd64.zip",
-          "sha256": "08425bab0f3340107fca30f59e7488be08b14e943e62cf87918a852db7fdeaf3",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/send-to-terminal-2.0.0-darwin-amd64.zip",
+          "sha256": "860662cf346b52e8d66e33a52fd2583be5a1d0e5337fa17616b445cede16a438",
           "runtime": "Native Go (darwin/amd64)"
         },
         "darwin/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/send-to-terminal-2.0.0-darwin-arm64.zip",
-          "sha256": "d0c58681917a9b02c08c601be6e69b9ea29e3d669ac27fe0e12d594c83e82675",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/send-to-terminal-2.0.0-darwin-arm64.zip",
+          "sha256": "03dd74f9d58bd6cbc18e6d13810a61b6beab28ab4b4ba77041538299a9f39002",
           "runtime": "Native Go (darwin/arm64)"
         },
         "linux/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/send-to-terminal-2.0.0-linux-amd64.zip",
-          "sha256": "0bdccc95a8f98bb13ee8a568680d5319eac348c540cf3f8fe18d1d4bc8b0c127",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/send-to-terminal-2.0.0-linux-amd64.zip",
+          "sha256": "12733dfbd3c29dc149dd3835d8d75243c751245c2ab97db9ac6b7a4d64e5b935",
           "runtime": "Native Go (linux/amd64)"
         },
         "linux/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/send-to-terminal-2.0.0-linux-arm64.zip",
-          "sha256": "82fc1acca94ead5774c14ea8959b3b8526c3976379194859406b69d633935b55",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/send-to-terminal-2.0.0-linux-arm64.zip",
+          "sha256": "c9b4c9e3fee0f438f6891a019e166ada9ed23e19b7a3af63f61fe87e658704e3",
           "runtime": "Native Go (linux/arm64)"
         }
       }
@@ -135,23 +135,23 @@
       "runtime": "Native Go binary (zero external runtime)",
       "platforms": {
         "darwin/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/system-monitor-2.0.0-darwin-amd64.zip",
-          "sha256": "8c10079a418f75b66ae746cd33a4749036d92073d6ede0e7c5f9c070c4fa44da",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/system-monitor-2.0.0-darwin-amd64.zip",
+          "sha256": "294333a4c1438aa14cc6923ff05969f215e4156b28b17c7e1052795857133daf",
           "runtime": "Native Go (darwin/amd64)"
         },
         "darwin/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/system-monitor-2.0.0-darwin-arm64.zip",
-          "sha256": "bbf876d5d86992253b93a4963475db48f5c95585dff9bb623b3ec68dea692e12",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/system-monitor-2.0.0-darwin-arm64.zip",
+          "sha256": "5d517a681920a0c3b19158ee0ffde0a4047bab561c63a4eadf33df520d02d118",
           "runtime": "Native Go (darwin/arm64)"
         },
         "linux/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/system-monitor-2.0.0-linux-amd64.zip",
-          "sha256": "24ed290e64d97d3d4cfeca6eb8c5355afbb4a0b102f0488fd1f8b69748b79cd0",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/system-monitor-2.0.0-linux-amd64.zip",
+          "sha256": "2fd97a90466f090ba67c2a5a6fee067c8ac7b224acb2b6a32ba41dd1ef8c3030",
           "runtime": "Native Go (linux/amd64)"
         },
         "linux/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/system-monitor-2.0.0-linux-arm64.zip",
-          "sha256": "2bb43e28be8e532084efd7849b9fe44e49dcbc03fc8250c98e397694f22060b5",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/system-monitor-2.0.0-linux-arm64.zip",
+          "sha256": "e4decd2fa327d5c69c18166c77a58d4a79dfe68f2bce9dcad878164a5aad9e61",
           "runtime": "Native Go (linux/arm64)"
         }
       }
@@ -166,23 +166,23 @@
       "runtime": "Native Go binary (zero external runtime)",
       "platforms": {
         "darwin/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/text-tools-2.0.0-darwin-amd64.zip",
-          "sha256": "34b5a98996cc73c8b38c8045b48d2c9ea2408c253440c0cda3511f4f46a4a630",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/text-tools-2.0.0-darwin-amd64.zip",
+          "sha256": "c47ddf2df86ada4a770ee8e08ecd34b0c560c534c4c764ad1aa4420972ca5d5c",
           "runtime": "Native Go (darwin/amd64)"
         },
         "darwin/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/text-tools-2.0.0-darwin-arm64.zip",
-          "sha256": "4023c367f9a446834c3f971ac9cb65357dc88daaa5853d587f579ed700b312ca",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/text-tools-2.0.0-darwin-arm64.zip",
+          "sha256": "41a991f7d07f0c4bd751074e679a452c349189e3c972f43702b0ef3b016b6f32",
           "runtime": "Native Go (darwin/arm64)"
         },
         "linux/amd64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/text-tools-2.0.0-linux-amd64.zip",
-          "sha256": "3f1eb14b9a227d6e6d2b8654375d566e862533d6b91a29516fb2556d7fcf1804",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/text-tools-2.0.0-linux-amd64.zip",
+          "sha256": "87b2223f13d59aec7a048ea1660a9b54da4511aea9d1f4197e491caa88a8f72a",
           "runtime": "Native Go (linux/amd64)"
         },
         "linux/arm64": {
-          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.0.0/text-tools-2.0.0-linux-arm64.zip",
-          "sha256": "96700688269a64d83bbc32d587253e6946358cc94b2de8e9b451ffe3c911f07c",
+          "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-v2.1.0/text-tools-2.0.0-linux-arm64.zip",
+          "sha256": "f315ed10dd54ce6efbc57882b47f1c07216e3f154b2240242d70c02ebc7c7d49",
           "runtime": "Native Go (linux/arm64)"
         }
       }
