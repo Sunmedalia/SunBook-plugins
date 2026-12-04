@@ -64,6 +64,39 @@
       }
     },
     {
+      "id": "lsp-clangd",
+      "name": "C / C++ (clangd)",
+      "version": "1.0.0",
+      "description": "Full C and C++ semantic completion, diagnostics, goto-definition, references, rename, and formatting powered by clangd.",
+      "author": "Sunmedalia",
+      "repository": "https://github.com/Sunmedalia/SunBook-plugins",
+      "runtime": "Declarative LSP (uses system language server)",
+      "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-lsp-v1.0.0/lsp-clangd-1.0.0.zip",
+      "sha256": "4422e88aed506cb23cdd12cf58bd404e7a44a0efef44499f8f0d2d57d381f851"
+    },
+    {
+      "id": "lsp-java",
+      "name": "Java (jdtls)",
+      "version": "1.0.0",
+      "description": "Full Java semantic completion, auto-imports, diagnostics, goto-definition, rename, and formatting powered by Eclipse JDT Language Server (jdtls).",
+      "author": "Sunmedalia",
+      "repository": "https://github.com/Sunmedalia/SunBook-plugins",
+      "runtime": "Declarative LSP (uses system language server)",
+      "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-lsp-v1.0.0/lsp-java-1.0.0.zip",
+      "sha256": "722c2bacbe83131778f3110937202501be3f1e87fef1e3f831dea642a742cfc7"
+    },
+    {
+      "id": "lsp-rust",
+      "name": "Rust (rust-analyzer)",
+      "version": "1.0.0",
+      "description": "Full Rust semantic completion, auto-imports, diagnostics, goto-definition, rename, and formatting powered by rust-analyzer.",
+      "author": "Sunmedalia",
+      "repository": "https://github.com/Sunmedalia/SunBook-plugins",
+      "runtime": "Declarative LSP (uses system language server)",
+      "url": "https://github.com/Sunmedalia/SunBook-plugins/releases/download/plugins-lsp-v1.0.0/lsp-rust-1.0.0.zip",
+      "sha256": "0d4d2ab2ac7825fcf6d398af01e1710daf93ad0ddfae5179e7fbdc0d91f4f76f"
+    },
+    {
       "id": "markdown-tools",
       "name": "Markdown Tools",
       "version": "2.0.0",
